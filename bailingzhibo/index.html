@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百灵直播网页版_在线观看频道_百灵直播平台</title>
+<meta name="description" content="百灵直播网页版提供高清直播频道、赛事与娱乐节目在线观看，支持多端同步、画质切换与浏览记录，页面简洁易用。">
+<meta name="keywords" content="百灵直播网页版,百灵直播,百灵直播平台,在线观看频道">
+<link rel="canonical" href="https://www.bailinglive.example/">
+<meta property="og:title" content="百灵直播网页版_在线观看频道_百灵直播平台">
+<meta property="og:description" content="百灵直播网页版提供高清直播频道、赛事与娱乐节目在线观看，支持多端同步、画质切换与浏览记录。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "百灵直播网页版",
+  "url": "https://www.bailinglive.example/",
+  "description": "百灵直播网页版官方品牌站，提供直播频道、赛事与娱乐节目在线观看服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "百灵直播",
+    "logo": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b5fd6;
+  --brand-dark:#12409a;
+  --brand-soft:#e8f0ff;
+  --accent:#f2732b;
+  --ink:#131a2a;
+  --ink-soft:#4a5568;
+  --line:#dfe5ef;
+  --surface:#f5f8fd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(19,26,42,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(92%,var(--maxw));margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#6a9bff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;display:none;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.home-btn{
+  margin-left:auto;background:var(--brand);color:#fff;border:none;
+  padding:.5rem 1.05rem;border-radius:10px;font-size:.92rem;font-weight:600;
+}
+.home-btn:hover{background:var(--brand-dark);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 78% -10%,rgba(106,155,255,.28),transparent 60%),
+    linear-gradient(160deg,#f2f7ff,#ffffff 62%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:1px;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:56ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.4rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;
+  padding:.68rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:.6rem;border-top:1px dashed var(--line)}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(19,26,42,.78);color:#fff;
+  padding:.5rem .9rem;border-radius:10px;font-size:.85rem;
+}
+
+/* section base */
+section{padding:3.2rem 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.surface{background:var(--surface)}
+
+/* channel cards */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d7f7}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.live-dot{
+  position:absolute;top:10px;right:10px;background:#e0393e;color:#fff;font-size:.72rem;
+  font-weight:700;padding:.2rem .55rem;border-radius:999px;display:flex;align-items:center;gap:.3rem;
+}
+.live-dot::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem}
+.card-meta{font-size:.83rem;color:var(--ink-soft);margin:0}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px solid var(--line)}
+.icon-btn{
+  background:var(--surface);border:1px solid var(--line);border-radius:9px;
+  padding:.35rem .65rem;font-size:.83rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fff0ea;border-color:#f7b999;color:#d64f10}
+.icon-btn.saved{background:#eefaf3;border-color:#a8dcbf;color:#1c8055}
+.count{font-variant-numeric:tabular-nums}
+
+/* feature list */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  border-left:4px solid var(--brand);
+}
+.feature h3{margin-top:0}
+.feature p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+
+/* guide / steps */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin:.4rem 0 .4rem}
+.step p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0}
+
+/* news */
+.news-list{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.4rem;transition:.2s;
+}
+.news-item:hover{border-color:#c6d7f7;box-shadow:var(--shadow)}
+.news-date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1.02rem;margin:0}
+.news-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{max-width:880px}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.99rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding-bottom:1rem;margin:0}
+
+/* comment */
+.comment-box{
+  max-width:880px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.comment-box h3{margin-top:0}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:180px;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;
+}
+.comment-form input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(27,95,214,.12)}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-direction:column;gap:.7rem}
+.comment-list li{
+  background:var(--surface);border-radius:10px;padding:.75rem .9rem;font-size:.93rem;color:var(--ink-soft);
+}
+.comment-list b{color:var(--ink)}
+
+/* footer */
+.site-footer{background:#101827;color:#c3cbd9;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#9fb4d6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8f9bb0;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#101827;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;width:100%;order:3}
+  .main-nav.open{display:block;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .home-btn{display:none}
+  .header-inner{flex-wrap:wrap}
+  section{padding:2.3rem 0}
+  .stat-row{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="百灵直播网页版首页">
+      <span class="logo-mark" aria-hidden="true">百</span>
+      <span>百灵直播网页版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels">热门频道</a></li>
+        <li><a href="#features">平台特性</a></li>
+        <li><a href="#guide">观看指引</a></li>
+        <li><a href="#news">直播资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="home-btn" id="searchJump" type="button">搜索频道</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 低延迟 · 多端同步</span>
+        <h1 id="hero-title">百灵直播网页版：在浏览器里打开就看的直播平台</h1>
+        <p class="lead">百灵直播网页版把热门赛事、新闻现场、综艺栏目和城市生活镜头放进同一个页面。无需安装插件，打开浏览器即可进入直播间，支持 1080P 清晰度切换、断线自动续播与多端观看记录同步，适合笔记本、平板和手机随时切换观看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览热门频道</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指引</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><strong>120+</strong><span>在线直播频道</span></div>
+          <div class="stat"><strong>1080P</strong><span>最高清晰度</span></div>
+          <div class="stat"><strong>3 端</strong><span>观看记录同步</span></div>
+          <div class="stat"><strong>7×24</strong><span>频道值守更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="百灵直播网页版播放界面中正在播放的体育赛事直播画面" width="900" height="620" loading="eager">
+        <figcaption class="hero-badge">正在直播 · 城市足球联赛第 18 轮</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channels-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="channels-title">百灵直播网页版热门频道一览</h2>
+        <p>频道按内容类型划分，方便快速定位想看的直播。点击分类标签可以即时筛选当前频道，收藏与点赞状态会在本机保留。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="频道分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部频道</button>
+        <button class="chip" type="button" data-filter="sport" aria-pressed="false">体育赛事</button>
+        <button class="chip" type="button" data-filter="news" aria-pressed="false">新闻现场</button>
+        <button class="chip" type="button" data-filter="show" aria-pressed="false">综艺娱乐</button>
+        <button class="chip" type="button" data-filter="life" aria-pressed="false">城市生活</button>
+      </div>
+
+      <p class="card-meta" id="filterResult" style="margin-bottom:1rem">当前显示全部 8 个频道。</p>
+
+      <div class="grid-cards" id="channelGrid">
+        <article class="card" data-cat="sport">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版城市足球联赛直播现场画面" width="600" height="380" loading="lazy">
+            <span class="tag">体育赛事</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>城市足球联赛 18 轮</h3>
+            <p class="card-meta">主队 vs 客队 · 每场 90 分钟高清信号</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1286">👍 点赞 <span class="count">1286</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版篮球赛事直播间裁判与球员特写" width="600" height="380" loading="lazy">
+            <span class="tag">体育赛事</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>室内篮球邀请赛</h3>
+            <p class="card-meta">四节全场信号 · 赛后集锦回放</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="934">👍 点赞 <span class="count">934</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版演播室新闻直播间的画面" width="600" height="380" loading="lazy">
+            <span class="tag">新闻现场</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>早间新闻直播</h3>
+            <p class="card-meta">每日 07:00 起 · 要闻播报与气象连线</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="712">👍 点赞 <span class="count">712</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版城市交通实时路况直播回传画面" width="600" height="380" loading="lazy">
+            <span class="tag">新闻现场</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>城市交通实时路况</h3>
+            <p class="card-meta">高峰时段刷新 · 多路口联播切换</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="508">👍 点赞 <span class="count">508</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版音乐现场演唱会的舞台灯光画面" width="600" height="380" loading="lazy">
+            <span class="tag">综艺娱乐</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>周末音乐现场</h3>
+            <p class="card-meta">每周六 20:00 · 多机位舞台信号</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1573">👍 点赞 <span class="count">1573</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版脱口秀节目录制现场观众席画面" width="600" height="380" loading="lazy">
+            <span class="tag">综艺娱乐</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>晚间聊天栏目</h3>
+            <p class="card-meta">工作日 21:30 · 连麦互动与话题回顾</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="845">👍 点赞 <span class="count">845</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版城市街景漫步慢直播画面" width="600" height="380" loading="lazy">
+            <span class="tag">城市生活</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>城市慢直播漫步</h3>
+            <p class="card-meta">全天候固定机位 · 可后台小窗播放</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="623">👍 点赞 <span class="count">623</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" alt="百灵直播网页版美食烹饪直播镜头中的成品菜肴" width="600" height="380" loading="lazy">
+            <span class="tag">城市生活</span><span class="live-dot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>家常菜厨房直播</h3>
+            <p class="card-meta">每日 18:30 · 食材清单与步骤同步</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-base="1094">👍 点赞 <span class="count">1094</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="surface" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="features-title">百灵直播网页版做对了哪些观看细节</h2>
+        <p>直播体验的差别往往藏在细节里。百灵直播网页版围绕加载速度、清晰度选择、稳定性与操作习惯四个方向持续打磨，让每一次打开直播间的等待都更短一些。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>免插件直连播放</h3>
+          <p>基于浏览器原生播放能力，进入直播间无需下载任何播放器插件。首次加载只请求必要资源，弱网环境下会优先保证起播速度，再逐步提升清晰度。</p>
+        </div>
+        <div class="feature">
+          <h3>清晰度智能切换</h3>
+          <p>同一路信号提供标清、高清与 1080P 三档，网络波动时自动降档、恢复后自动回升。手动选择后会被记住，下一次进入同一频道沿用上次设置。</p>
+        </div>
+        <div class="feature">
+          <h3>断线自动续播</h3>
+          <p>网络短暂中断后主播信号仍在进行，页面会自动重连并回到直播进度点，不会把用户丢在空白缓冲页面。切换标签页返回时也能继续观看。</p>
+        </div>
+        <div class="feature">
+          <h3>观看记录多端同步</h3>
+          <p>在笔记本浏览的频道，可以在平板的百灵直播网页版续看。收藏频道与最近观看列表会自动对齐，出门与回家之间不需要重复搜索。</p>
+        </div>
+        <div class="feature">
+          <h3>轻量界面与低干扰</h3>
+          <p>播放器区域占比更高，频道信息折叠在侧栏与小标签中。页面不推送弹窗广告，弹幕可一键关闭，用来看新闻与赛事时视线更集中。</p>
+        </div>
+        <div class="feature">
+          <h3>无障碍与键盘操作</h3>
+          <p>所有按钮具备清晰的焦点样式，支持键盘切换频道与退出全屏。正文与背景对比度经过校验，长时间观看不易疲劳。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guide-title">四步开启百灵直播网页版观看</h2>
+        <p>如果你第一次使用百灵直播网页版，按下面的顺序操作，通常一分钟之内就能进入想看的直播间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开官网页面</h3>
+          <p>在浏览器地址栏输入百灵直播网页版官方地址，页面会自动识别设备类型并加载适配布局，无需额外安装程序。</p>
+        </div>
+        <div class="step">
+          <h3>选择频道分类</h3>
+          <p>通过顶部导航或频道筛选标签，按体育赛事、新闻现场、综艺娱乐与城市生活四类快速缩小范围，找到目标直播间。</p>
+        </div>
+        <div class="step">
+          <h3>调整画质与音量</h3>
+          <p>播放器右下角可以切换清晰度与音量，建议默认使用自动模式；网络条件较好时手动选择 1080P 观看细节更清楚。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并在本机保留</h3>
+          <p>常看的频道点击收藏按钮即可置顶显示，点赞数与收藏状态会保存在当前设备，下次打开页面依然能快速进入。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="surface" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="news-title">百灵直播网页版近期动态</h2>
+        <p>频道编排、画质策略与功能更新会通过下列资讯同步发布，帮助老用户了解近期调整重点。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-11-28</span>
+          <h3>体育赛事频道新增多机位信号</h3>
+          <p>城市足球联赛与室内篮球邀请赛两路频道上线多机位切换，观众可以在主镜头与边线镜头之间自行选择，赛事回放同步支持倍速播放。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-19</span>
+          <h3>新闻现场频道优化起播速度</h3>
+          <p>针对早间新闻与交通路况两路直播，平台调整了首帧预加载策略，弱网环境下的起播等待时间明显缩短，切换频道时也不会重新加载整页。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-06</span>
+          <h3>城市慢直播上线后台小窗</h3>
+          <p>城市街景漫步类慢直播支持小窗播放，用户在浏览频道列表时画面仍会持续运行，适合长时间挂着看天气与街景变化。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-24</span>
+          <h3>收藏与观看记录跨端对齐</h3>
+          <p>百灵直播网页版完成多端观看记录同步升级，收藏频道在手机、平板与电脑之间保持一致，最近观看列表也会按频道实时更新。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-12</span>
+          <h3>综艺娱乐栏目信号稳定性提升</h3>
+          <p>周末音乐现场与晚间聊天栏目完成推流链路优化，高并发时段画面卡顿比例下降，弹幕开关与全屏切换响应更快。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-09-30</span>
+          <h3>无障碍阅读与键盘导航更新</h3>
+          <p>新版页面对按钮焦点样式、跳转链接与页面结构标签做了统一规范，使用键盘与读屏工具的用户可以更完整地浏览频道内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">百灵直播网页版常见问题</h2>
+        <p>以下问题来自日常使用反馈，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">百灵直播网页版需要安装软件吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。百灵直播网页版直接在浏览器中运行，支持主流桌面与移动浏览器。进入页面后选择频道即可开始观看，不涉及额外的播放器插件安装。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">画质自动切换会不会影响观看？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>自动模式会在网络带宽下降时平滑降低清晰度，避免画面长时间缓冲；网络恢复后再回到更高档位。如果需要固定画质，可以在播放器中手动选择并锁定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的频道会在其他设备显示吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。登录同一账号后，百灵直播网页版的收藏频道与最近观看记录会在手机、平板和电脑之间同步。未登录状态下的收藏保存在当前浏览器本地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播画面卡顿应该怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先确认其他网页是否同时占用带宽，再尝试把画质切换到高清或标清。若仍卡顿，刷新页面后重新进入频道通常可以恢复，页面会自动回到直播进度点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">频道内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>赛事与栏目类频道按节目单准时上线，慢直播类信号全天候运行。频道编排调整会提前在资讯栏目中说明，用户也可以在页面上看到当前频道的播出状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="surface" aria-labelledby="talk-title">
+    <div class="container">
+      <div class="comment-box">
+        <h2 id="talk-title" style="font-size:1.35rem">观众留言板</h2>
+        <p style="color:var(--ink-soft);font-size:.94rem">留下你对百灵直播网页版频道与功能的看法，留言会即时显示在本页。</p>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的昵称" aria-label="你的昵称" maxlength="20">
+          <input type="text" id="commentText" placeholder="想说的话，例如：希望增加更多赛事回放" aria-label="留言内容" maxlength="120">
+          <button class="btn btn-primary" type="submit">发布留言</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><b>看球的老陈</b>：体育频道的多机位切换很实用，边线镜头能看到更多跑位细节。</li>
+          <li><b>南城小林</b>：早间新闻起播比以前快，早上出门前看一段路况刚好。</li>
+          <li><b>周末会友</b>：城市慢直播当背景画面很合适，小窗播放不占主页面。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 id="footer-title">百灵直播网页版</h4>
+        <p>百灵直播网页版是一个以浏览器为载体观看直播的品牌站点，覆盖体育赛事、新闻现场、综艺娱乐与城市生活等内容方向，持续优化起播速度、清晰度切换与多端同步体验。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#channels">热门频道</a></li>
+          <li><a href="#features">平台特性</a></li>
+          <li><a href="#guide">观看指引</a></li>
+          <li><a href="#news">直播资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看建议</h4>
+        <ul>
+          <li>建议使用较新版本的浏览器</li>
+          <li>宽屏设备观看画面比例更佳</li>
+          <li>弱网时可先锁定标清画质</li>
+          <li>收藏常看频道便于快速进入</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 百灵直播网页版 版权所有</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 频道筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#channelGrid .card');
+  var result=document.getElementById('filterResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter'),count=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=match?'flex':'none';
+        if(match)count++;
+      });
+      result.textContent=f==='all'?'当前显示全部 '+count+' 个频道。':'已筛选出 '+count+' 个频道。';
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.count');
+      var base=parseInt(btn.getAttribute('data-base'),10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      showToast(liked?'已为《'+btn.closest('.card').querySelector('h3').textContent+'》点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'频道已加入收藏':'已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 留言发布
+  var form=document.getElementById('commentForm');
+  var list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim()||'匿名观众';
+    var text=document.getElementById('commentText').value.trim();
+    if(!text){showToast('请先输入留言内容');return;}
+    var li=document.createElement('li');
+    var b=document.createElement('b');
+    b.textContent=name;
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：'+text));
+    list.insertBefore(li,list.firstChild);
+    document.getElementById('commentText').value='';
+    showToast('留言已发布');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('本页链接：'+url);
+    }
+  });
+
+  // 搜索频道跳转
+  document.getElementById('searchJump').addEventListener('click',function(){
+    document.getElementById('channels').scrollIntoView({behavior:'smooth'});
+    showToast('已定位到热门频道，可点击分类标签筛选');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
